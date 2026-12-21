@@ -1,0 +1,38 @@
+Third-party notices
+===================
+
+This repository is an unofficial deployment template. It is not affiliated
+with, endorsed by, or sponsored by Basic Machines.
+
+Basic Memory
+------------
+Project:    Basic Memory
+Author:     Basic Machines (https://www.basicmachines.co/)
+Source:     https://github.com/basicmachines-co/basic-memory
+Website:    https://basicmemory.com
+Docs:       https://docs.basicmemory.com
+Version:    1.1.0 (source: https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)
+License:    GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
+            https://www.gnu.org/licenses/agpl-3.0.html
+
+How it is used: this template runs Basic Memory UNMODIFIED, as the published
+container image ghcr.io/basicmachines-co/basic-memory:1.1.0 (see Dockerfile).
+No upstream source code is copied into or modified by this repository. The
+complete corresponding source for that version is available at the Source link
+above. If you modify Basic Memory and offer it to users over a network, the
+AGPL requires you to offer them your modified source.
+
+Basic Memory, Basic Machines and related names belong to their respective
+owners and are used here only to identify the software this template deploys.
+
+bmwrap (this repository)
+------------------------
+The Go wrapper in cmd/ and internal/ is original work, licensed under the MIT
+License (see LICENSE). That license covers only the wrapper. It does not
+relicense Basic Memory, which remains under the AGPL.
+
+Go
+--
+bmwrap is built with the Go toolchain and standard library only, which are
+distributed under a BSD-style license (https://go.dev/LICENSE). There are no
+third-party Go module dependencies.
